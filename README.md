@@ -360,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0042-trapping-rain-water) |
 | [0085-maximal-rectangle](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0085-maximal-rectangle) |
 | [0091-decode-ways](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0091-decode-ways) |
+| [0096-unique-binary-search-trees](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0096-unique-binary-search-trees) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0131-palindrome-partitioning) |
 | [0213-house-robber-ii](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0213-house-robber-ii) |
@@ -380,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0050-powx-n) |
 | [0060-permutation-sequence](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0060-permutation-sequence) |
 | [0069-sqrtx](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0069-sqrtx) |
+| [0096-unique-binary-search-trees](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0096-unique-binary-search-trees) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0231-power-of-two) |
@@ -555,6 +557,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0096-unique-binary-search-trees) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0589-n-ary-tree-preorder-traversal) |
 ## Depth-First Search
@@ -636,6 +639,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0096-unique-binary-search-trees) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0104-maximum-depth-of-binary-tree) |
 ## Bitmask
 |  |
@@ -754,4 +758,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0279-perfect-squares) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0096-unique-binary-search-trees) |
 <!---LeetCode Topics End-->
