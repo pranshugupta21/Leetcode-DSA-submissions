@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0322-coin-change) |
 | [0349-intersection-of-two-arrays](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0349-intersection-of-two-arrays) |
 | [0410-split-array-largest-sum](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0410-split-array-largest-sum) |
+| [0416-partition-equal-subset-sum](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0416-partition-equal-subset-sum) |
 | [0436-find-right-interval](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0436-find-right-interval) |
 | [0456-132-pattern](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0456-132-pattern) |
 | [0475-heaters](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0475-heaters) |
@@ -370,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0322-coin-change) |
 | [0410-split-array-largest-sum](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0410-split-array-largest-sum) |
+| [0416-partition-equal-subset-sum](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0416-partition-equal-subset-sum) |
 | [0486-predict-the-winner](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0486-predict-the-winner) |
 | [0494-target-sum](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0518-coin-change-ii) |
@@ -760,6 +762,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0279-perfect-squares](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0416-partition-equal-subset-sum) |
 | [0518-coin-change-ii](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
 |  |
@@ -771,4 +774,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0096-unique-binary-search-trees) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
