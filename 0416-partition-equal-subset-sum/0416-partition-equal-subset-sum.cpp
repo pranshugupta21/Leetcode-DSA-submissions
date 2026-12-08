@@ -6,17 +6,17 @@ public:
         if(sum%2==1) return false;
         sum/=2;
         int n=nums.size();
-        vector<vector<bool>>dp(n+1,vector<bool>(sum+1));
-        for(int i=0;i<=n;i++){
-            for(int j=0;j<=sum;j++){
-                if(j==0 || i==0 && j==0)dp[i][j]=true;
-                else if(i==0) dp[i][j]=false;
-                else if(nums[i-1]<=j){
-                    dp[i][j]=dp[i-1][j]||dp[i-1][j-nums[i-1]];
+        vector<vector<bool>>dp(n+1,vector<bool>(sum+1,false));
+        for(int i=0;i<n;i++)
+            dp[i][0]=true;
+        for(int i=1;i<=n;i++){
+            for(int j=1;j<=sum;j++){
+                bool not_take = dp[i-1][j];
+                bool take=false;
+                 if(nums[i-1]<=j){
+                     take=dp[i-1][j-nums[i-1]];
                 }
-                else{
-                    dp[i][j]=dp[i-1][j];
-                }
+                    dp[i][j]=take||not_take;
             }
         }
         return dp[n][sum];
