@@ -1,24 +1,25 @@
 class Solution {
 public:
-    int solve(vector<int>&coins, vector<vector<int>>&dp, int idx ,int amt){
-        if(idx==0){
-            if(amt % coins[0]==0) return amt/coins[0];
-            return INT_MAX;
-        }
-        if(dp[idx][amt]!=-1) return dp[idx][amt];
-        int not_take=solve(coins,dp,idx-1,amt);
-        int take=INT_MAX;                                          // unbounded knapsack so remain in same index 
-        if(coins[idx]<=amt){
-          take=solve(coins,dp,idx,amt-coins[idx]);
-          if(take<INT_MAX) take+=1;
-        }
-        return dp[idx][amt]=min(take,not_take);
-    }
     int coinChange(vector<int>& coins, int amount) {
        int n=coins.size();
-       vector<vector<int>>dp(n+1,vector<int>(amount+1,-1));
-       int ans=solve(coins,dp,n-1,amount);
-       if(ans>=INT_MAX) return -1;
-       return ans;
+       vector<vector<int>>dp(n+1,vector<int>(amount+1,0));
+       for(int T=0;T<=amount;T++){
+        if(T % coins[0]==0) dp[0][T]= T/coins[0];
+        else dp[0][T]=INT_MAX;
+       }
+       for(int i=1;i<n;i++){
+        for(int t=0;t<=amount;t++){                                     // bottom up 
+            int not_take=dp[i-1][t];
+            int take=INT_MAX;
+            if(coins[i]<=t){
+                 take= dp[i][t-coins[i]];
+                 if(take<INT_MAX){
+                    take+=1;
+                 }
+        }
+        dp[i][t]=min(take,not_take);
+       }
+       }
+       return dp[n-1][amount]==INT_MAX?-1:dp[n-1][amount];                 // return dp[n-1][amount]
     }
 };
