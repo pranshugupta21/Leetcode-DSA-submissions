@@ -6,19 +6,19 @@ public:
         if(sum%2==1) return false;
         sum/=2;
         int n=nums.size();
-        vector<vector<bool>>dp(n+1,vector<bool>(sum+1,false));
-        for(int i=0;i<n;i++)
-            dp[i][0]=true;
+        vector<bool>prev(sum+1,false),curr(sum+1,false);
+        prev[0]=curr[0]=true;
         for(int i=1;i<=n;i++){
             for(int j=1;j<=sum;j++){
-                bool not_take = dp[i-1][j];
+                bool not_take = prev[j];
                 bool take=false;
                  if(nums[i-1]<=j){
-                     take=dp[i-1][j-nums[i-1]];
+                     take=prev[j-nums[i-1]];
                 }
-                    dp[i][j]=take||not_take;
+                    curr[j]=take||not_take;
             }
+            prev=curr;
         }
-        return dp[n][sum];
+        return prev[sum];
     }
 };
