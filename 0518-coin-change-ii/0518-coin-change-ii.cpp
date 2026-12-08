@@ -11,6 +11,6 @@ public:
             else dp[i][j]=dp[i-1][j];
         }
        }
-        return static_cast<int>(dp[n][amount]);
+        return (int)(dp[n][amount]);
     }
 };
