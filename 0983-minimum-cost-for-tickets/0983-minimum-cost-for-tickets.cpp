@@ -8,16 +8,14 @@ public:
      int op1=costs[0]+solve(days,costs,i+1,n,dp);
      int j=i;
 
-     while(j<n && days[j]<days[i]+7){
-        j++;                              // j points to 1st day that is not covered by 7 day pass
-     }
-
+     j=lower_bound(days.begin(),days.end(),days[i]+7)-days.begin();
+  
+     // j points to 1st day that is not covered by 7 day pass
+     
      int op2=costs[1]+solve(days,costs,j,n,dp);
       j=i;
 
-     while(j<n && days[j]<days[i]+30){
-        j++;
-     }
+     j=lower_bound(days.begin(),days.end(),days[i]+30)-days.begin();
 
      int op3=costs[2]+solve(days,costs,j,n,dp);
      j=i;
