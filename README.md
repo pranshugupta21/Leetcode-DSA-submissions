@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0416-partition-equal-subset-sum) |
 | [0436-find-right-interval](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0436-find-right-interval) |
 | [0456-132-pattern](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0456-132-pattern) |
+| [0474-ones-and-zeroes](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0474-ones-and-zeroes) |
 | [0475-heaters](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0475-heaters) |
 | [0485-max-consecutive-ones](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0485-max-consecutive-ones) |
 | [0486-predict-the-winner](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0486-predict-the-winner) |
@@ -335,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0282-expression-add-operators](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0282-expression-add-operators) |
 | [0316-remove-duplicate-letters](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0316-remove-duplicate-letters) |
 | [0409-longest-palindrome](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0409-longest-palindrome) |
+| [0474-ones-and-zeroes](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0474-ones-and-zeroes) |
 | [0784-letter-case-permutation](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0784-letter-case-permutation) |
 | [0856-score-of-parentheses](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -376,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0322-coin-change) |
 | [0410-split-array-largest-sum](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0410-split-array-largest-sum) |
 | [0416-partition-equal-subset-sum](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0474-ones-and-zeroes) |
 | [0486-predict-the-winner](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0486-predict-the-winner) |
 | [0494-target-sum](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0518-coin-change-ii) |
@@ -770,6 +773,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0474-ones-and-zeroes) |
 | [0518-coin-change-ii](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0518-coin-change-ii) |
 | [1049-last-stone-weight-ii](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1049-last-stone-weight-ii) |
 ## Complete Knapsack
@@ -786,5 +790,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0474-ones-and-zeroes) |
 | [1049-last-stone-weight-ii](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1049-last-stone-weight-ii) |
 <!---LeetCode Topics End-->
