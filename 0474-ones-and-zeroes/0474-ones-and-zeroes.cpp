@@ -1,27 +1,20 @@
 class Solution {
 public:
-    int dp[101][101][601];
-    int solve(vector<pair<int,int>>&count,int m,int n,int i){
-        if(i>=count.size() || (m==0 && n==0)) return 0;
-        if(dp[m][n][i]!=-1) return dp[m][n][i];
-        int take=0;
-        if(count[i].first<=m && count[i].second<=n){
-            take=1+solve(count,m-count[i].first,n-count[i].second,i+1);
-        }
-        int nottake=solve(count,m,n,i+1);
-        return dp[m][n][i]=max(take,nottake);
-       }
     int findMaxForm(vector<string>& strs, int m, int n) {
         vector<pair<int,int>>count;
-        memset(dp,-1,sizeof(dp));
+        vector<vector<int>>dp(m+1,vector<int>(n+1,0));
         for(int i=0;i<strs.size();i++){
-            int x=0,y=0;
+            int zeros=0,ones=0;
             for(auto c:strs[i]){
-                if(c=='0') x++;
-                else y++;
+                if(c=='0') zeros++;
+                else ones++;
             }
-            count.push_back({x,y});
+            for(int a=m;a>=zeros;a--){
+                for(int b=n;b>=ones;b--){                           // we iterate backward so each string is only considered ones
+                   dp[a][b]=max(dp[a][b],1+dp[a-zeros][b-ones]);                 // max of not_take and take
+                }
+            }
         }
-        return solve(count,m,n,0);   
+        return dp[m][n];   
     }
 };
