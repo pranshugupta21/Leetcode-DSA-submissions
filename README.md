@@ -774,6 +774,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0416-partition-equal-subset-sum) |
 | [0474-ones-and-zeroes](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0474-ones-and-zeroes) |
+| [0494-target-sum](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0518-coin-change-ii) |
 | [1049-last-stone-weight-ii](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1049-last-stone-weight-ii) |
 ## Complete Knapsack
@@ -791,5 +792,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0416-partition-equal-subset-sum) |
 | [0474-ones-and-zeroes](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0474-ones-and-zeroes) |
+| [0494-target-sum](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0494-target-sum) |
 | [1049-last-stone-weight-ii](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1049-last-stone-weight-ii) |
 <!---LeetCode Topics End-->
