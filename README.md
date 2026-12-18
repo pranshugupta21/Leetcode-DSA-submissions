@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3042-count-prefix-and-suffix-pairs-i) |
 | [3048-earliest-second-to-mark-indices-i](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3048-earliest-second-to-mark-indices-i) |
+| [3186-maximum-total-damage-with-spell-casting](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3186-maximum-total-damage-with-spell-casting) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3779-minimum-number-of-operations-to-have-distinct-elements](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3779-minimum-number-of-operations-to-have-distinct-elements) |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2790-maximum-number-of-groups-with-increasing-length](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/2790-maximum-number-of-groups-with-increasing-length) |
 | [2817-minimum-absolute-difference-between-elements-with-constraint](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/2817-minimum-absolute-difference-between-elements-with-constraint) |
 | [3048-earliest-second-to-mark-indices-i](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3048-earliest-second-to-mark-indices-i) |
+| [3186-maximum-total-damage-with-spell-casting](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Sliding Window
 |  |
 | ------- |
@@ -305,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2260-minimum-consecutive-cards-to-pick-up](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/2260-minimum-consecutive-cards-to-pick-up) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
+| [3186-maximum-total-damage-with-spell-casting](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3186-maximum-total-damage-with-spell-casting) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3779-minimum-number-of-operations-to-have-distinct-elements](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3779-minimum-number-of-operations-to-have-distinct-elements) |
 ## Two Pointers
@@ -324,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2071-maximum-number-of-tasks-you-can-assign](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/2071-maximum-number-of-tasks-you-can-assign) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/2563-count-the-number-of-fair-pairs) |
+| [3186-maximum-total-damage-with-spell-casting](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## String
 |  |
 | ------- |
@@ -400,6 +404,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1947-maximum-compatibility-score-sum](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1947-maximum-compatibility-score-sum) |
 | [2597-the-number-of-beautiful-subsets](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2944-minimum-number-of-coins-for-fruits](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/2944-minimum-number-of-coins-for-fruits) |
+| [3186-maximum-total-damage-with-spell-casting](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Math
 |  |
 | ------- |
@@ -502,6 +507,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2597-the-number-of-beautiful-subsets](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/2597-the-number-of-beautiful-subsets) |
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/2602-minimum-operations-to-make-all-array-elements-equal) |
 | [2790-maximum-number-of-groups-with-increasing-length](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/2790-maximum-number-of-groups-with-increasing-length) |
+| [3186-maximum-total-damage-with-spell-casting](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3186-maximum-total-damage-with-spell-casting) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 ## Divide and Conquer
 |  |
@@ -528,6 +534,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1189-maximum-number-of-balloons](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1189-maximum-number-of-balloons) |
+| [3186-maximum-total-damage-with-spell-casting](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Segment Tree
 |  |
 | ------- |
