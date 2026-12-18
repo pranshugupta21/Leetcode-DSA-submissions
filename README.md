@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0322-coin-change) |
 | [0349-intersection-of-two-arrays](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0349-intersection-of-two-arrays) |
 | [0410-split-array-largest-sum](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0410-split-array-largest-sum) |
+| [0413-arithmetic-slices](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0413-arithmetic-slices) |
 | [0416-partition-equal-subset-sum](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0416-partition-equal-subset-sum) |
 | [0436-find-right-interval](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0436-find-right-interval) |
 | [0456-132-pattern](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0456-132-pattern) |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0209-minimum-size-subarray-sum) |
 | [0239-sliding-window-maximum](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0239-sliding-window-maximum) |
+| [0413-arithmetic-slices](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0413-arithmetic-slices) |
 | [0713-subarray-product-less-than-k](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0713-subarray-product-less-than-k) |
 | [0904-fruit-into-baskets](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0904-fruit-into-baskets) |
 | [1052-grumpy-bookstore-owner](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1052-grumpy-bookstore-owner) |
@@ -388,6 +390,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0322-coin-change) |
 | [0410-split-array-largest-sum](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0410-split-array-largest-sum) |
+| [0413-arithmetic-slices](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0413-arithmetic-slices) |
 | [0416-partition-equal-subset-sum](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0416-partition-equal-subset-sum) |
 | [0474-ones-and-zeroes](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0474-ones-and-zeroes) |
 | [0486-predict-the-winner](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0486-predict-the-winner) |
