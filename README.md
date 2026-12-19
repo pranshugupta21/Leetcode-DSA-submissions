@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0983-minimum-cost-for-tickets](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0983-minimum-cost-for-tickets) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1024-video-stitching](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1024-video-stitching) |
+| [1027-longest-arithmetic-subsequence](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1027-longest-arithmetic-subsequence) |
 | [1049-last-stone-weight-ii](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1049-last-stone-weight-ii) |
 | [1052-grumpy-bookstore-owner](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1052-grumpy-bookstore-owner) |
 | [1095-find-in-mountain-array](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1095-find-in-mountain-array) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0875-koko-eating-bananas) |
 | [0981-time-based-key-value-store](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0981-time-based-key-value-store) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1027-longest-arithmetic-subsequence](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1027-longest-arithmetic-subsequence) |
 | [1095-find-in-mountain-array](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1095-find-in-mountain-array) |
 | [1201-ugly-number-iii](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1201-ugly-number-iii) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -300,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0740-delete-and-earn](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0740-delete-and-earn) |
 | [0904-fruit-into-baskets](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0904-fruit-into-baskets) |
 | [0981-time-based-key-value-store](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0981-time-based-key-value-store) |
+| [1027-longest-arithmetic-subsequence](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1027-longest-arithmetic-subsequence) |
 | [1189-maximum-number-of-balloons](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1189-maximum-number-of-balloons) |
 | [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
 | [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
@@ -403,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0740-delete-and-earn](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0740-delete-and-earn) |
 | [0983-minimum-cost-for-tickets](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0983-minimum-cost-for-tickets) |
 | [1024-video-stitching](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1024-video-stitching) |
+| [1027-longest-arithmetic-subsequence](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1027-longest-arithmetic-subsequence) |
 | [1049-last-stone-weight-ii](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1049-last-stone-weight-ii) |
 | [1105-filling-bookcase-shelves](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1105-filling-bookcase-shelves) |
 | [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
