@@ -1,25 +1,22 @@
 class Solution {
 public:
-    int solve(vector<int>&nums,int idx,int diff,vector<vector<int>>&dp){
-        if(idx<0) return 0;
-        if(dp[idx][diff+501]!=-1) return dp[idx][diff+501];
-        int ans=0;
-        for(int i=idx-1;i>=0;i--){
-            if(nums[idx]-nums[i]==diff){
-                 ans=max(ans,1+solve(nums,i,diff,dp));
-            }
-        }
-        return dp[idx][diff+501]=ans;
-    }
     int longestArithSeqLength(vector<int>& nums) {
         int n=nums.size();
         if(n<=2) return n;
-        vector<vector<int>>dp(n+1,vector<int>(1003,-1));
+       // vector<vector<int>>dp(n+1,vector<int>(1003,-1));
+       unordered_map<int,int>dp[n+1];
         int ans=0;
         for(int i=1;i<n;i++){
-            for(int j=i-1;j>=0;j--){
+            for(int j=0;j<i;j++){
                 int diff=nums[i]-nums[j];
-                ans=max(ans,2+solve(nums,j,diff,dp));
+                if(dp[j][diff]>0){ //dp[j][diff] > 0 means a valid subsequence already ends at j with that difference. Extend it by adding nums[i]. so 1+dp[j][diff]
+                  dp[i][diff]=max(dp[i][diff],1+dp[j][diff]);
+                }
+                else{// no previous subsequence found ending at j with difference diff so and two element can form an arithmetic subsequence   
+                    dp[i][diff]=2;
+                }
+
+                ans=max(ans,dp[i][diff]);
             }
         }
         return ans;
