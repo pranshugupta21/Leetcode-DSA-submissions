@@ -10,9 +10,9 @@ public:
             for(int j=0;j<i;j++){
                 int diff=nums[i]-nums[j];
                 if(dp[j][diff]>0){ //dp[j][diff] > 0 means a valid subsequence already ends at j with that difference. Extend it by adding nums[i]. so 1+dp[j][diff]
-                  dp[i][diff]=max(dp[i][diff],1+dp[j][diff]);
+                  dp[i][diff]=1+dp[j][diff];
                 }
-                else{// no previous subsequence found ending at j with difference diff so and two element can form an arithmetic subsequence   
+                else{// no previous subsequence found ending at j with difference diff so and two element can form an arithmetic subsequence   i.e is nums[j]-nums[i]
                     dp[i][diff]=2;
                 }
 
