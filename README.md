@@ -414,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0494-target-sum](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0518-coin-change-ii) |
 | [0526-beautiful-arrangement](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0526-beautiful-arrangement) |
+| [0552-student-attendance-record-ii](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0552-student-attendance-record-ii) |
 | [0740-delete-and-earn](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0740-delete-and-earn) |
 | [0983-minimum-cost-for-tickets](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0983-minimum-cost-for-tickets) |
 | [1024-video-stitching](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1024-video-stitching) |
