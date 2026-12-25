@@ -6,7 +6,7 @@ public:
         }
         if(dp[i][ac][lc]!=-1) return dp[i][ac][lc];
         long long pres=solve(dp,n,i+1,mod,ac,0)%mod;
-        long long absent=0;
+        long long absent=0;                                 // TC: O(N*2*3)
         if(ac<1){ // if it is less than 1 i can add 1 more 'A'
          absent= solve(dp,n,i+1,mod,ac+1,0)%mod;
         }
