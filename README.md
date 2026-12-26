@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3779-minimum-number-of-operations-to-have-distinct-elements](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3779-minimum-number-of-operations-to-have-distinct-elements) |
+| [3842-toggle-light-bulbs](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Binary Search
 |  |
@@ -324,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3186-maximum-total-damage-with-spell-casting) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3779-minimum-number-of-operations-to-have-distinct-elements](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3779-minimum-number-of-operations-to-have-distinct-elements) |
+| [3842-toggle-light-bulbs](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -533,6 +535,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2790-maximum-number-of-groups-with-increasing-length](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/2790-maximum-number-of-groups-with-increasing-length) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3186-maximum-total-damage-with-spell-casting) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3842-toggle-light-bulbs](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -676,6 +679,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0054-spiral-matrix) |
 | [0735-asteroid-collision](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/0735-asteroid-collision) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [3842-toggle-light-bulbs](https://github.com/pranshugupta21/Leetcode-DSA-submissions/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
