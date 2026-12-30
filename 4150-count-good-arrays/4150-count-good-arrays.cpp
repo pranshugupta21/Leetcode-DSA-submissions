@@ -5,9 +5,11 @@ public:
         if(i>=nums.size()) return 1;
         if(dp[i][prev]!=-1) return dp[i][prev];
         long long ans=0;
-        if(prev>=1 && prev<=nums[i]) ans+=solve(dp,nums,i+1,prev);
-        if(prev-1>=1 && prev-1<=nums[i]) ans+=solve(dp,nums,i+1,prev-1);
-        if(prev+1>=1 && prev+1<=nums[i]) ans+=solve(dp,nums,i+1,prev+1);
+        int mn=max(1,prev-1);
+        int mx=min(prev+1,nums[i]);
+        for(int pre=mn;pre<=mx;pre++){
+            ans=ans+solve(dp,nums,i+1,pre);
+        }
         return dp[i][prev]=ans%mod;
     }
     int countGoodArrays(vector<int>& nums) {
