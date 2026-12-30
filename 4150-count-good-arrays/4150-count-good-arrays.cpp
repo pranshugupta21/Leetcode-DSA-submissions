@@ -1,24 +1,21 @@
 class Solution {
 public:
-    long long mod=1e9+7;
-    int solve(vector<vector<int>>&dp,vector<int>&nums,int i,int prev){
-        if(i>=nums.size()) return 1;
-        if(dp[i][prev]!=-1) return dp[i][prev];
-        long long ans=0;
-        int mn=max(1,prev-1);
-        int mx=min(prev+1,nums[i]);
-        for(int pre=mn;pre<=mx;pre++){
-            ans=ans+solve(dp,nums,i+1,pre);
-        }
-        return dp[i][prev]=ans%mod;
-    }
+    long long mod=1e9+7;  // bottom up
     int countGoodArrays(vector<int>& nums) {
         int n=nums.size();
-        vector<vector<int>>dp(n+1,vector<int>(101,-1));
-        int ans=0;
+        int mx=*max_element(nums.begin(),nums.end())+2;
+        vector<int>dp(mx); // dp[i]=no of good arrays from[0,i] with value v
+
         for(int i=1;i<=nums[0];i++){     // base case for i = 0 replacing every value between [1,nums[i]]
-            ans=(ans+solve(dp,nums,1,i))%mod;
+            dp[i]=1;
         }
-        return ans;
+        for(int i=1;i<n;i++){
+          vector<int>ndp(mx); // this is curr state
+          for(int j=1;j<=nums[i];j++){
+            ndp[j]=(0ll+dp[j]+dp[j+1]+dp[j-1])%mod;
+          }
+          dp=ndp;
+        }
+        return accumulate(dp.begin(),dp.end(),0ll)%mod; //dp[n-1] all states sum; 
     }
 };
