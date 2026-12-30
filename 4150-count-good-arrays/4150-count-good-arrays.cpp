@@ -7,7 +7,7 @@ public:
         long long ans=0;
         if(prev>=1 && prev<=nums[i]) ans+=solve(dp,nums,i+1,prev);
         if(prev-1>=1 && prev-1<=nums[i]) ans+=solve(dp,nums,i+1,prev-1);
-        if(nums[i]>=1 && prev+1<=nums[i]) ans+=solve(dp,nums,i+1,prev+1);
+        if(prev+1>=1 && prev+1<=nums[i]) ans+=solve(dp,nums,i+1,prev+1);
         return dp[i][prev]=ans%mod;
     }
     int countGoodArrays(vector<int>& nums) {
