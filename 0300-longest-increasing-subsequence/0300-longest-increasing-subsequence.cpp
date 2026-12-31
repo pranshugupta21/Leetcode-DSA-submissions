@@ -9,8 +9,8 @@ public:
                 if(nums[i]>nums[j]){
                     dp[i]=max(dp[i],1+dp[j]);
                 }
-                ans=max(ans,dp[i]);
             }
+             ans=max(ans,dp[i]);
 
         }
         return ans;
