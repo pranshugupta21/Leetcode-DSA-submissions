@@ -11,8 +11,8 @@ public:
                     }
                     else if(t[j]+1>t[i]){
                         t[i]=t[j]+1;
-                        count[i]=count[j];   // previous count sequence count[i]: count of NO of LIS ending at index i
-                    }
+                        count[i]=count[j];   // previous count sequence count[i]: count of NO of LIS  of length t[i]ending at index i
+                    }        
                 }
             }
         }
